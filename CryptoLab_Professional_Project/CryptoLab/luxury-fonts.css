@@ -1,0 +1,73 @@
+:root {
+  --luxury-latin: "Cormorant Garamond", Georgia, serif;
+  --luxury-arabic-body: "Noto Naskh Arabic", "Times New Roman", serif;
+  --luxury-arabic-heading: "Aref Ruqaa", "Noto Naskh Arabic", serif;
+}
+
+html[lang="fr"] body,
+html[lang="en"] body {
+  font-family: var(--luxury-latin);
+  font-weight: 500;
+}
+
+html[lang="ar"] body {
+  font-family: var(--luxury-arabic-body);
+  font-weight: 500;
+}
+
+html[lang="fr"] h1,
+html[lang="fr"] h2,
+html[lang="fr"] h3,
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] h3 {
+  font-family: var(--luxury-latin);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3 {
+  font-family: var(--luxury-arabic-heading);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+html[lang="fr"] h1 span,
+html[lang="en"] h1 span {
+  font-family: var(--luxury-latin);
+  font-style: italic;
+  font-weight: 600;
+}
+
+html[lang="ar"] h1 {
+  line-height: 1.35;
+}
+
+html[lang="ar"] .brand,
+html[lang="ar"] .main-nav,
+html[lang="ar"] .top-actions,
+html[lang="ar"] .algorithm-tab,
+html[lang="ar"] .segmented button,
+html[lang="ar"] .run-button,
+html[lang="ar"] .text-button {
+  font-family: var(--luxury-arabic-body);
+}
+
+html[lang="fr"] .brand,
+html[lang="fr"] .main-nav,
+html[lang="fr"] .top-actions,
+html[lang="fr"] .algorithm-tab,
+html[lang="fr"] .segmented button,
+html[lang="fr"] .run-button,
+html[lang="fr"] .text-button,
+html[lang="en"] .brand,
+html[lang="en"] .main-nav,
+html[lang="en"] .top-actions,
+html[lang="en"] .algorithm-tab,
+html[lang="en"] .segmented button,
+html[lang="en"] .run-button,
+html[lang="en"] .text-button {
+  font-family: var(--luxury-latin);
+}

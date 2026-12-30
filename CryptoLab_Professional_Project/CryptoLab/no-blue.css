@@ -1,0 +1,124 @@
+body:not(.light-theme) {
+  --bg: #09070b;
+  --panel: #151116;
+  --panel2: #0d0a0e;
+  --line: #3c2d35;
+  --muted: #b8aaaf;
+  --text: #f5eee5;
+  --cyan: #d8b86c;
+  --blue: #8f405f;
+  background:
+    radial-gradient(circle at 82% 12%, rgba(143, 64, 95, .13), transparent 27%),
+    radial-gradient(circle at 12% 72%, rgba(216, 184, 108, .07), transparent 24%),
+    linear-gradient(135deg, #09070b 0%, #110d12 48%, #08070a 100%);
+  color: #f5eee5;
+}
+
+body:not(.light-theme) .topbar {
+  background: rgba(9, 7, 11, .92);
+  border-bottom-color: #3c2d35;
+}
+
+body:not(.light-theme) .ambient-one { background: #8f405f; }
+body:not(.light-theme) .ambient-two { background: #d8b86c; }
+
+body:not(.light-theme) .brand small,
+body:not(.light-theme) .main-nav,
+body:not(.light-theme) .status,
+body:not(.light-theme) .hero-copy>p,
+body:not(.light-theme) .hero-meta,
+body:not(.light-theme) .step-count,
+body:not(.light-theme) .panel-label,
+body:not(.light-theme) .field-head label,
+body:not(.light-theme) .key-control label,
+body:not(.light-theme) .action-control>label,
+body:not(.light-theme) .process-title,
+body:not(.light-theme) .algorithm-tab small,
+body:not(.light-theme) .algorithm-tab i,
+body:not(.light-theme) .panel-note p,
+body:not(.light-theme) .workbench-head small,
+body:not(.light-theme) .secure-label,
+body:not(.light-theme) .field-head span,
+body:not(.light-theme) .editor-foot,
+body:not(.light-theme) .key-control small,
+body:not(.light-theme) .segmented button,
+body:not(.light-theme) .feedback,
+body:not(.light-theme) .matrix-rule,
+body:not(.light-theme) .method-top,
+body:not(.light-theme) .method-card p,
+body:not(.light-theme) .example span,
+body:not(.light-theme) .example small,
+body:not(.light-theme) .about-box p,
+body:not(.light-theme) .about-stats span,
+body:not(.light-theme) footer {
+  color: #b8aaaf !important;
+}
+
+body:not(.light-theme) .orbit,
+body:not(.light-theme) .orbit-b {
+  border-color: rgba(216, 184, 108, .28);
+}
+
+body:not(.light-theme) .orbit-b {
+  border-color: rgba(143, 64, 95, .42);
+}
+
+body:not(.light-theme) select,
+body:not(.light-theme) .editor-card,
+body:not(.light-theme) .algorithm-panel,
+body:not(.light-theme) .workbench,
+body:not(.light-theme) .method-card,
+body:not(.light-theme) .about-box,
+body:not(.light-theme) .feedback,
+body:not(.light-theme) .history-drawer,
+body:not(.light-theme) .comparison-card,
+body:not(.light-theme) .stat-card {
+  background: linear-gradient(145deg, #21151b, #0d0a0e);
+  border-color: #3c2d35;
+}
+
+body:not(.light-theme) .cipher-core {
+  background:
+    radial-gradient(circle at 35% 28%, rgba(240, 217, 154, .22), transparent 24%),
+    linear-gradient(145deg, #4b2a39, #1a1117 54%, #0d0a0d);
+  border-color: #73505d;
+}
+
+body:not(.light-theme) .float-chip,
+body:not(.light-theme) .alg-icon,
+body:not(.light-theme) .matrix-cell,
+body:not(.light-theme) .process-chip,
+body:not(.light-theme) .history-item,
+body:not(.light-theme) .step-item {
+  background: linear-gradient(145deg, #30202a, #151016);
+  border-color: #61414f;
+}
+
+body:not(.light-theme) .editor-card textarea,
+body:not(.light-theme) .key-control input,
+body:not(.light-theme) .comparison-input,
+body:not(.light-theme) .comparison-card textarea,
+body:not(.light-theme) .compare-text,
+body:not(.light-theme) .segmented,
+body:not(.light-theme) .feature-action,
+body:not(.light-theme) .icon-button {
+  background: #100d10;
+  border-color: #4b3540;
+  color: #f5eee5;
+}
+
+body:not(.light-theme) .editor-card textarea::placeholder {
+  color: #7a6d72;
+}
+
+body:not(.light-theme) .segmented button.selected,
+body:not(.light-theme) .icon-button.active,
+body:not(.light-theme) .step-number {
+  background: linear-gradient(145deg, #553344, #281820);
+  color: #f0d99a;
+}
+
+body:not(.light-theme) .run-button {
+  background: linear-gradient(145deg, #f0d99a, #bd9250);
+  color: #181013;
+}
