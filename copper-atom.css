@@ -1,0 +1,397 @@
+:root {
+  --copper-bg: #0e0c0b;
+  --copper-panel: #191513;
+  --copper-deep: #100d0c;
+  --copper: #d77a3d;
+  --copper-soft: #f1b86b;
+  --copper-bright: #ffc98a;
+  --copper-sage: #889681;
+  --copper-ivory: #f7efe6;
+  --copper-muted: #b8aaa1;
+  --copper-line: #4a3b33;
+}
+
+html,
+body {
+  background: var(--copper-bg) !important;
+  color: var(--copper-ivory) !important;
+}
+
+body:not(.light-theme) {
+  --bg: var(--copper-bg);
+  --panel: var(--copper-panel);
+  --panel2: var(--copper-deep);
+  --line: var(--copper-line);
+  --muted: var(--copper-muted);
+  --text: var(--copper-ivory);
+  --cyan: var(--copper);
+  --blue: var(--copper-sage);
+  background:
+    radial-gradient(circle at 80% 12%, rgba(215,122,61,.12), transparent 26%),
+    radial-gradient(circle at 15% 76%, rgba(136,150,129,.08), transparent 24%),
+    radial-gradient(circle at 50% 46%, rgba(241,184,107,.035), transparent 34%),
+    linear-gradient(135deg,#0e0c0b,#15110f 48%,#0b0908) !important;
+}
+
+body:not(.light-theme)::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(215,122,61,.07), transparent 10%),
+    repeating-radial-gradient(circle at 50% 38%, transparent 0 94px, rgba(136,150,129,.024) 95px 96px);
+}
+
+body:not(.light-theme) .ambient-one { background: #d77a3d !important; opacity:.10; }
+body:not(.light-theme) .ambient-two { background: #889681 !important; opacity:.07; }
+body:not(.light-theme) .topbar {
+  background: rgba(14,12,11,.93) !important;
+  border-bottom-color: var(--copper-line) !important;
+}
+
+body:not(.light-theme) .brand em,
+body:not(.light-theme) .brand-mark span,
+body:not(.light-theme) .status i,
+body:not(.light-theme) .live-dot,
+body:not(.light-theme) .eyebrow,
+body:not(.light-theme) .eyebrow>span:first-child,
+body:not(.light-theme) .language-label,
+body:not(.light-theme) .step-count b,
+body:not(.light-theme) .panel-note,
+body:not(.light-theme) .result-state,
+body:not(.light-theme) .text-button,
+body:not(.light-theme) .feedback>span:first-child,
+body:not(.light-theme) .matrix-cell,
+body:not(.light-theme) .process-chip b,
+body:not(.light-theme) .about-stats b,
+body:not(.light-theme) .formula,
+body:not(.light-theme) .method-symbol,
+body:not(.light-theme) h1 span,
+body:not(.light-theme) .feature-dock-head b,
+body:not(.light-theme) .stat-card b,
+body:not(.light-theme) .comparison-card h3,
+body:not(.light-theme) .step-item b {
+  color: var(--copper-bright) !important;
+}
+
+body:not(.light-theme) .brand small,
+body:not(.light-theme) .main-nav,
+body:not(.light-theme) .status,
+body:not(.light-theme) .hero-copy>p,
+body:not(.light-theme) .hero-meta,
+body:not(.light-theme) .step-count,
+body:not(.light-theme) .panel-label,
+body:not(.light-theme) .field-head label,
+body:not(.light-theme) .key-control label,
+body:not(.light-theme) .action-control>label,
+body:not(.light-theme) .process-title,
+body:not(.light-theme) .algorithm-tab small,
+body:not(.light-theme) .algorithm-tab i,
+body:not(.light-theme) .panel-note p,
+body:not(.light-theme) .workbench-head small,
+body:not(.light-theme) .secure-label,
+body:not(.light-theme) .field-head span,
+body:not(.light-theme) .editor-foot,
+body:not(.light-theme) .key-control small,
+body:not(.light-theme) .segmented button,
+body:not(.light-theme) .feedback,
+body:not(.light-theme) .matrix-rule,
+body:not(.light-theme) .method-top,
+body:not(.light-theme) .method-card p,
+body:not(.light-theme) .example span,
+body:not(.light-theme) .example small,
+body:not(.light-theme) .about-box p,
+body:not(.light-theme) .about-stats span,
+body:not(.light-theme) footer,
+body:not(.light-theme) .feature-dock-head span,
+body:not(.light-theme) .stat-card span,
+body:not(.light-theme) .comparison-card small,
+body:not(.light-theme) .step-item p {
+  color: var(--copper-muted) !important;
+}
+
+body:not(.light-theme) .algorithm-panel,
+body:not(.light-theme) .workbench,
+body:not(.light-theme) .method-card,
+body:not(.light-theme) .about-box,
+body:not(.light-theme) .editor-card,
+body:not(.light-theme) .feedback,
+body:not(.light-theme) .feature-panel,
+body:not(.light-theme) .history-drawer,
+body:not(.light-theme) .comparison-card,
+body:not(.light-theme) .stat-card,
+body:not(.light-theme) .feature-dock {
+  background: linear-gradient(145deg,#211915,#100d0c) !important;
+  border-color: var(--copper-line) !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.04),0 24px 55px rgba(0,0,0,.55) !important;
+}
+
+body:not(.light-theme) .algorithm-tab:hover,
+body:not(.light-theme) .algorithm-tab.active,
+body:not(.light-theme) .segmented button.selected,
+body:not(.light-theme) .icon-button.active,
+body:not(.light-theme) .step-number {
+  background: linear-gradient(145deg,#4a3022,#261b16) !important;
+  border-color: #8d5937 !important;
+  color: var(--copper-soft) !important;
+}
+
+body:not(.light-theme) .brand-mark,
+body:not(.light-theme) .alg-icon,
+body:not(.light-theme) .float-chip,
+body:not(.light-theme) .matrix-cell,
+body:not(.light-theme) .process-chip,
+body:not(.light-theme) .history-item,
+body:not(.light-theme) .step-item,
+body:not(.light-theme) .icon-button,
+body:not(.light-theme) .feature-action,
+body:not(.light-theme) .dock-close {
+  background: linear-gradient(145deg,#30231d,#19130f) !important;
+  border-color: #654734 !important;
+  color: var(--copper-soft) !important;
+}
+
+body:not(.light-theme) .brand-mark {
+  border-color: var(--copper) !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.12),0 8px 24px rgba(0,0,0,.45),0 0 18px rgba(215,122,61,.13) !important;
+}
+
+body:not(.light-theme) .cipher-core {
+  background:
+    radial-gradient(circle at 38% 30%, rgba(255,201,138,.35), transparent 18%),
+    radial-gradient(circle at 50% 50%, rgba(215,122,61,.25), transparent 30%),
+    linear-gradient(145deg,#5b3928,#201713 55%,#0d0b0a) !important;
+  border-color: #8a593b !important;
+  box-shadow:
+    inset 0 1px rgba(255,255,255,.14),
+    inset -12px -16px 25px rgba(0,0,0,.45),
+    0 24px 55px rgba(0,0,0,.62),
+    0 0 38px rgba(215,122,61,.16) !important;
+}
+
+body:not(.light-theme) .cipher-core span,
+body:not(.light-theme) .cipher-core b,
+body:not(.light-theme) .cipher-core small {
+  color: var(--copper-bright) !important;
+}
+
+body:not(.light-theme) .orbit { border-color: rgba(215,122,61,.42) !important; }
+body:not(.light-theme) .orbit-b { border-color: rgba(136,150,129,.42) !important; }
+
+body:not(.light-theme) .editor-card textarea,
+body:not(.light-theme) .key-control input,
+body:not(.light-theme) .comparison-input,
+body:not(.light-theme) .comparison-card textarea,
+body:not(.light-theme) .compare-text,
+body:not(.light-theme) .segmented,
+body:not(.light-theme) .formula,
+body:not(.light-theme) .feature-action,
+body:not(.light-theme) select {
+  background: #100d0c !important;
+  border-color: #514035 !important;
+  color: var(--copper-ivory) !important;
+}
+
+body:not(.light-theme) .editor-card textarea::placeholder { color:#756b66 !important; }
+body:not(.light-theme) .key-control input:focus {
+  border-color: var(--copper) !important;
+  box-shadow:0 0 0 3px rgba(215,122,61,.10) !important;
+}
+
+body:not(.light-theme) .run-button {
+  background: linear-gradient(145deg,var(--copper-bright),#d56832) !important;
+  color:#201009 !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.38),0 10px 24px rgba(0,0,0,.46),0 0 20px rgba(215,122,61,.15) !important;
+}
+
+body:not(.light-theme) .matrix-cell.key-letter {
+  background: linear-gradient(145deg,#5a3d2d,#302119) !important;
+  border-color: #b56f48 !important;
+}
+
+body:not(.light-theme) .status i,
+body:not(.light-theme) .live-dot {
+  background: var(--copper) !important;
+  box-shadow:0 0 12px rgba(215,122,61,.65) !important;
+}
+
+/* Light theme: warm paper, dark ink, copper accents. Every surface and text state is explicit. */
+body.light-theme {
+  --bg: #f5efe8;
+  --panel: #fffaf4;
+  --panel2: #ebe1d7;
+  --line: #cbbbac;
+  --muted: #695d56;
+  --text: #2b2420;
+  --cyan: #9a4d24;
+  --blue: #58665a;
+  background:
+    radial-gradient(circle at 80% 12%, rgba(215,122,61,.10), transparent 26%),
+    radial-gradient(circle at 15% 75%, rgba(136,150,129,.12), transparent 24%),
+    linear-gradient(135deg,#f9f4ed,#e9dfd5) !important;
+  color:#2b2420 !important;
+}
+
+body.light-theme .topbar {
+  background:rgba(249,244,237,.94) !important;
+  border-bottom-color:#cbbbac !important;
+}
+
+body.light-theme .algorithm-panel,
+body.light-theme .workbench,
+body.light-theme .method-card,
+body.light-theme .about-box,
+body.light-theme .editor-card,
+body.light-theme .feedback,
+body.light-theme .feature-panel,
+body.light-theme .history-drawer,
+body.light-theme .comparison-card,
+body.light-theme .stat-card,
+body.light-theme .feature-dock,
+body.light-theme .history-item,
+body.light-theme .step-item,
+body.light-theme .feature-dock-head {
+  background:linear-gradient(145deg,#fffaf4,#e9dfd5) !important;
+  border-color:#cbbbac !important;
+  color:#2b2420 !important;
+}
+
+body.light-theme .brand,
+body.light-theme .brand small,
+body.light-theme .main-nav,
+body.light-theme .status,
+body.light-theme .hero-copy>p,
+body.light-theme .hero-meta,
+body.light-theme .section-heading,
+body.light-theme .step-count,
+body.light-theme .panel-label,
+body.light-theme .field-head label,
+body.light-theme .key-control label,
+body.light-theme .action-control>label,
+body.light-theme .process-title,
+body.light-theme .algorithm-tab,
+body.light-theme .algorithm-tab small,
+body.light-theme .algorithm-tab i,
+body.light-theme .panel-note p,
+body.light-theme .workbench-head,
+body.light-theme .workbench-head small,
+body.light-theme .secure-label,
+body.light-theme .field-head span,
+body.light-theme .editor-foot,
+body.light-theme .key-control small,
+body.light-theme .segmented button,
+body.light-theme .feedback,
+body.light-theme .matrix-rule,
+body.light-theme .method-top,
+body.light-theme .method-card p,
+body.light-theme .example span,
+body.light-theme .example small,
+body.light-theme .about-box p,
+body.light-theme .about-stats span,
+body.light-theme footer,
+body.light-theme .feature-dock-head span,
+body.light-theme .stat-card span,
+body.light-theme .comparison-card small,
+body.light-theme .step-item p,
+body.light-theme .history-item small {
+  color:#695d56 !important;
+}
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme b,
+body.light-theme .brand,
+body.light-theme .algorithm-tab b,
+body.light-theme .feature-dock-head b,
+body.light-theme .comparison-card h3,
+body.light-theme .stat-card b,
+body.light-theme .step-item b,
+body.light-theme .history-item p {
+  color:#2b2420 !important;
+}
+
+body.light-theme .eyebrow,
+body.light-theme .eyebrow>span:first-child,
+body.light-theme .brand em,
+body.light-theme .brand-mark span,
+body.light-theme .language-label,
+body.light-theme .step-count b,
+body.light-theme .panel-note,
+body.light-theme .result-state,
+body.light-theme .text-button,
+body.light-theme .feedback>span:first-child,
+body.light-theme .matrix-cell,
+body.light-theme .process-chip b,
+body.light-theme .about-stats b,
+body.light-theme .formula,
+body.light-theme .method-symbol,
+body.light-theme h1 span,
+body.light-theme .feature-dock-head b,
+body.light-theme .stat-card b,
+body.light-theme .comparison-card h3,
+body.light-theme .step-item b {
+  color:#9a4d24 !important;
+}
+
+body.light-theme .editor-card textarea,
+body.light-theme .key-control input,
+body.light-theme .comparison-input,
+body.light-theme .comparison-card textarea,
+body.light-theme .compare-text,
+body.light-theme .segmented,
+body.light-theme .formula,
+body.light-theme .feature-action,
+body.light-theme select,
+body.light-theme .comparison-card,
+body.light-theme .stat-card {
+  background:#f8f1ea !important;
+  border-color:#bcae9f !important;
+  color:#2b2420 !important;
+}
+
+body.light-theme .editor-card textarea::placeholder,
+body.light-theme .comparison-card textarea::placeholder {
+  color:#81736b !important;
+}
+
+body.light-theme .segmented button.selected,
+body.light-theme .icon-button.active,
+body.light-theme .step-number {
+  background:linear-gradient(145deg,#d7b18f,#bd865e) !important;
+  color:#2b1b13 !important;
+}
+
+body.light-theme .run-button {
+  background:linear-gradient(145deg,#d77a3d,#ad5429) !important;
+  color:#fff8ef !important;
+}
+
+body.light-theme .icon-button,
+body.light-theme .feature-action,
+body.light-theme .dock-close,
+body.light-theme .history-clear {
+  color:#2b2420 !important;
+}
+
+body.light-theme .matrix-cell,
+body.light-theme .process-chip,
+body.light-theme .history-item,
+body.light-theme .step-item {
+  background:#f8f1ea !important;
+  border-color:#bcae9f !important;
+  color:#2b2420 !important;
+}
+
+body.light-theme .matrix-cell.key-letter {
+  background:#e1c2ac !important;
+  border-color:#9a4d24 !important;
+}
+
+body.light-theme .status i,
+body.light-theme .live-dot {
+  background:#9a4d24 !important;
+  box-shadow:0 0 12px rgba(154,77,36,.35) !important;
+}

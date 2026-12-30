@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CryptoLab — laboratoire pédagogique de chiffrement classique : César, Vigenère et Playfair.">
+  <title>CryptoLab | Classical Cryptography Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=DM+Mono:wght@400;500&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="luxury-fonts.css">
+  <link rel="stylesheet" href="luxury-3d.css">
+  <link rel="stylesheet" href="redesign.css">
+  <link rel="stylesheet" href="copper-atom.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CryptoLab home">
+      <span class="brand-mark">C<span>·</span></span>
+      <span><b>CRYPTO</b><em>LAB</em><small>CLASSICAL CIPHER STUDIO</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#workspace" data-i18n="navLab">Laboratoire</a>
+      <a href="#algorithms" data-i18n="navAlgorithms">Algorithmes</a>
+      <a href="#about" data-i18n="navAbout">À propos</a>
+    </nav>
+    <div class="top-actions">
+      <span class="status"><i></i><span data-i18n="local">Traitement local</span></span>
+      <label class="language-label" for="language">◎</label>
+      <select id="language" aria-label="Language">
+        <option value="fr">FR</option><option value="ar">العربية</option><option value="en">EN</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span><span data-i18n="eyebrow">LABORATOIRE DE CRYPTOGRAPHIE CLASSIQUE</span></div>
+        <h1 data-i18n="heroTitle">Explorez l’art du<br><span>chiffrement.</span></h1>
+        <p data-i18n="heroText">Un espace interactif pour comprendre, tester et comparer trois méthodes historiques de cryptographie.</p>
+        <div class="hero-meta"><span>01 / 03 — CÉSAR</span><span>02 / 03 — VIGENÈRE</span><span>03 / 03 — PLAYFAIR</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="cipher-core"><span>⌘</span><b>0101</b><small>SECURE / ENCODE</small></div>
+        <div class="float-chip chip-a">A → D</div><div class="float-chip chip-b">KXQF</div><div class="float-chip chip-c">I/J</div>
+      </div>
+    </section>
+
+    <section class="workspace section" id="workspace">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span><span data-i18n="workspaceEyebrow">INTERACTIVE WORKSPACE</span></div><h2 data-i18n="workspaceTitle">Espace de chiffrement</h2></div>
+        <span class="step-count">WORKSPACE <b>01</b></span>
+      </div>
+      <div class="lab-grid">
+        <aside class="algorithm-panel">
+          <div class="panel-label" data-i18n="chooseAlgorithm">CHOISIR UN ALGORITHME</div>
+          <button class="algorithm-tab active" data-alg="caesar"><span class="alg-icon">C</span><span><b>César</b><small data-i18n="shiftCipher">Chiffrement par décalage</small></span><i>↗</i></button>
+          <button class="algorithm-tab" data-alg="vigenere"><span class="alg-icon">V</span><span><b>Vigenère</b><small data-i18n="polyalphabetic">Chiffrement polyalphabétique</small></span><i>↗</i></button>
+          <button class="algorithm-tab" data-alg="playfair"><span class="alg-icon">P</span><span><b>Playfair</b><small data-i18n="digraphCipher">Chiffrement par digrammes</small></span><i>↗</i></button>
+          <div class="panel-note"><span>✳</span><p data-i18n="panelNote">Ces méthodes sont étudiées à des fins pédagogiques. Elles ne protègent pas des données sensibles modernes.</p></div>
+        </aside>
+
+        <div class="workbench">
+          <div class="workbench-head"><div><span class="live-dot"></span><b id="currentAlgorithm">CÉSAR</b><small id="algorithmType">SHIFT CIPHER</small></div><span class="secure-label">CLASSIC / 001</span></div>
+          <div class="editor-grid">
+            <div class="editor-card">
+              <div class="field-head"><label for="plainText" data-i18n="inputText">TEXTE À TRAITER</label><span id="charCount">0 <span data-i18n="characters">caractères</span></span></div>
+              <textarea id="plainText" spellcheck="false" placeholder="Write your message here...">HELLO WORLD</textarea>
+              <div class="editor-foot"><span data-i18n="latinNote">Lettres latines A–Z utilisées par les algorithmes</span><button id="clearBtn" class="text-button" data-i18n="clear">Effacer</button></div>
+            </div>
+            <div class="editor-card result-card">
+              <div class="field-head"><label for="resultText" data-i18n="result">RÉSULTAT</label><span class="result-state" id="resultState" data-i18n="waiting">EN ATTENTE</span></div>
+              <textarea id="resultText" readonly placeholder="Your result will appear here..."></textarea>
+              <div class="editor-foot"><span data-i18n="resultNote">Résultat généré localement</span><button id="copyBtn" class="text-button" data-i18n="copy">Copier ↗</button></div>
+            </div>
+          </div>
+
+          <div class="controls-row">
+            <div class="key-control"><label for="keyInput" id="keyLabel" data-i18n="shiftKey">CLÉ (DÉCALAGE)</label><input id="keyInput" type="number" value="3" min="-100000" max="100000"><small id="keyHint" data-i18n="shiftHint">Entrez un nombre entier, par exemple 3.</small></div>
+            <div class="action-control"><label data-i18n="operation">OPÉRATION</label><div class="segmented"><button id="encryptBtn" class="selected" data-i18n="encrypt">Chiffrer</button><button id="decryptBtn" data-i18n="decrypt">Déchiffrer</button></div></div>
+            <button id="runBtn" class="run-button"><span data-i18n="run">Exécuter</span><b>↗</b></button>
+          </div>
+          <div class="feedback" id="feedback" role="status" aria-live="polite"><span>✦</span><span data-i18n="ready">Prêt. Entrez un texte et une clé, puis lancez le traitement.</span></div>
+
+          <div class="matrix-area" id="matrixArea" hidden>
+            <div class="matrix-title"><div><span class="eyebrow" data-i18n="keyMatrix">MATRICE DE CLÉ</span><h3 data-i18n="playfairSquare">Carré de Playfair 5 × 5</h3></div><span class="matrix-rule" data-i18n="ijRule">I / J partagent une case</span></div>
+            <div id="matrix" class="matrix"></div>
+          </div>
+          <div class="process-area" id="processArea" hidden>
+            <div class="process-title" data-i18n="processTitle">DÉCOMPOSITION DU TEXTE</div>
+            <div id="processContent" class="process-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="algorithms section" id="algorithms">
+      <div class="section-heading"><div><div class="eyebrow"><span></span><span data-i18n="learnEyebrow">UNDERSTAND THE METHODS</span></div><h2 data-i18n="learnTitle">Trois méthodes, trois logiques.</h2></div><span class="step-count">KNOWLEDGE <b>02</b></span></div>
+      <div class="method-grid">
+        <article class="method-card"><div class="method-top"><span>01 / SUBSTITUTION</span><span class="method-symbol">↗</span></div><h3>César</h3><p data-i18n="caesarDesc">Chaque lettre est remplacée par une autre située à un nombre fixe de positions dans l’alphabet.</p><div class="formula">E(x) = (x + k) mod 26</div><div class="example"><span data-i18n="example">EXEMPLE</span><b>HELLO → KHOOR</b><small data-i18n="caesarExample">Clé = 3</small></div></article>
+        <article class="method-card featured"><div class="method-top"><span>02 / POLYALPHABETIC</span><span class="method-symbol">↗</span></div><h3>Vigenère</h3><p data-i18n="vigenereDesc">Une clé composée de lettres détermine un décalage différent pour chaque lettre du message.</p><div class="formula">E(x) = (x + kᵢ) mod 26</div><div class="example"><span data-i18n="example">EXEMPLE</span><b>ATTACK + LEMON</b><small data-i18n="vigenereExample">La clé se répète jusqu’à la fin du texte.</small></div></article>
+        <article class="method-card"><div class="method-top"><span>03 / DIGRAPH</span><span class="method-symbol">↗</span></div><h3>Playfair</h3><p data-i18n="playfairDesc">Le texte est traité par paires de lettres à l’aide d’un carré de 5 × 5 construit avec la clé.</p><div class="formula">2 letters → 2 letters</div><div class="example"><span data-i18n="example">EXEMPLE</span><b>H E | L P | ...</b><small data-i18n="playfairExample">Même ligne, même colonne ou rectangle.</small></div></article>
+      </div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-box"><div><div class="eyebrow"><span></span><span data-i18n="aboutEyebrow">ABOUT THIS PROJECT</span></div><h2 data-i18n="aboutTitle">Apprendre en expérimentant.</h2><p data-i18n="aboutText">CryptoLab est un projet pédagogique consacré aux principes du chiffrement classique. Les calculs sont exécutés directement dans votre navigateur : aucun texte n’est envoyé à un serveur.</p></div><div class="about-stats"><div><b>03</b><span data-i18n="methods">ALGORITHMES</span></div><div><b>03</b><span data-i18n="languages">LANGUES</span></div><div><b>100%</b><span data-i18n="localStat">LOCAL</span></div></div></div>
+      <footer><span>© 2026 CRYPTOLAB — EDUCATIONAL PROJECT</span><span data-i18n="footer">Conçu pour apprendre les bases de la cryptographie.</span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+  <script src="features.js"></script>
+</body>
+</html>
